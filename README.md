@@ -64,9 +64,9 @@ The model was backtested by using earlier seasons to project a completed season 
 
 Multiple historical weighting combinations were tested. The selected weighting gave:
 
-- 10% weight to the oldest season
-- 10% weight to the middle season
-- 80% weight to the most recent season
+- 10% weight to 2023
+- 10% weight to 2024
+- 80% weight to 2025
 
 The backtest also evaluated:
 
