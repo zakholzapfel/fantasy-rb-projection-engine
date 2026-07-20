@@ -1,0 +1,31 @@
+rank,pre_long_td_rank,long_td_rank_change,player_type,player_display_name,team_2026,roster_status,depth_chart_rank,role_multiplier,schedule_rating,schedule_multiplier,projected_carries,projected_rushing_yards,projected_rushing_tds,projected_receptions,projected_receiving_yards,projected_receiving_tds,projected_custom_points,schedule_adjusted_points,projected_long_rushing_tds,projected_long_receiving_tds,projected_long_td_bonus,final_projected_points
+1,1,0,Veteran,Christian McCaffrey,SF,ACT,1,1.03,Average,1.0001,307.92,1238.54,9.77,97.95,887.01,6.53,607.91,607.97,0.109,0.109,0.44,608.41
+2,2,0,Veteran,Jonathan Taylor,IND,ACT,1,1.03,Average,1.0024,333.64,1614.77,17.43,43.48,355.27,1.95,558.56,559.9,2.897,0.0,5.81,565.71
+3,3,0,Veteran,Bijan Robinson,ATL,ACT,1,1.03,Average,1.0014,289.84,1468.37,7.62,77.35,770.23,3.81,551.83,552.6,1.648,0.927,5.16,557.76
+4,4,0,Veteran,Jahmyr Gibbs,DET,ACT,1,1.03,Average,1.0072,247.23,1263.5,13.53,74.87,597.72,4.65,530.52,534.34,3.502,0.0,7.05,541.39
+5,5,0,Veteran,De'Von Achane,MIA,ACT,1,1.03,Average,1.0006,245.67,1402.69,8.9,70.99,519.58,4.6,499.89,500.19,3.048,0.0,6.1,506.29
+6,7,1,Veteran,James Cook,BUF,ACT,1,1.03,Average,0.9978,301.68,1561.69,11.85,35.23,313.85,2.28,473.86,472.82,3.734,0.0,7.45,480.27
+7,6,-1,Veteran,Derrick Henry,BAL,ACT,1,1.03,Average,1.0008,315.28,1632.34,16.07,17.2,165.52,0.21,474.43,474.81,1.03,0.0,2.06,476.87
+8,8,0,Veteran,Kyren Williams,LA,ACT,1,1.03,Average,1.0044,281.27,1340.74,11.52,38.05,281.52,3.13,449.53,451.51,0.0,0.0,0.0,451.51
+9,9,0,Veteran,Saquon Barkley,PHI,ACT,1,1.03,Average,1.0064,313.79,1337.81,8.3,41.13,304.46,2.47,431.43,434.19,2.189,0.876,6.17,440.36
+10,10,0,Veteran,Josh Jacobs,GB,ACT,1,1.03,Average,0.9992,280.91,1112.88,14.49,42.31,338.45,1.04,422.81,422.47,1.068,0.0,2.13,424.6
+11,11,0,Veteran,Cam Skattebo,NYG,ACT,1,1.03,Average,0.9995,221.06,897.39,10.94,52.53,453.07,4.38,417.94,417.73,0.0,0.0,0.0,417.73
+12,12,0,Veteran,Omarion Hampton,LAC,ACT,1,1.03,Average,0.9973,241.25,1060.33,7.78,62.26,373.55,1.95,408.01,406.91,1.946,0.0,3.88,410.79
+13,13,0,Veteran,Chase Brown,CIN,ACT,1,1.03,Average,0.9968,222.65,974.12,5.71,64.81,422.25,4.7,396.75,395.48,0.0,0.146,0.29,395.77
+14,15,1,Veteran,Travis Etienne,NO,ACT,1,1.03,Average,1.0038,259.25,1081.13,7.13,40.19,319.29,5.05,387.71,389.18,0.927,0.927,3.72,392.9
+15,16,1,Veteran,Bucky Irving,TB,ACT,1,1.03,Average,0.9978,292.95,1043.6,2.47,52.07,476.0,4.67,389.85,388.99,0.0,1.556,3.11,392.1
+16,14,-2,Veteran,Javonte Williams,DAL,ACT,1,1.03,Average,1.0021,258.69,1189.02,10.37,41.14,180.53,1.97,390.64,391.46,0.0,0.0,0.0,391.46
+17,18,1,Veteran,Ashton Jeanty,LV,ACT,1,1.03,Average,0.9929,273.98,1004.25,5.15,56.65,356.38,5.15,384.81,382.08,2.06,1.03,6.14,388.22
+18,17,-1,Veteran,D'Andre Swift,CHI,ACT,1,1.03,Average,0.9957,246.36,1165.25,9.04,38.36,324.95,0.98,386.72,385.06,0.103,0.876,1.95,387.01
+19,19,0,Veteran,Breece Hall,NYJ,ACT,1,1.03,Average,0.9962,258.59,1130.66,4.56,45.58,420.16,1.62,381.2,379.75,1.082,0.978,4.1,383.85
+20,20,0,Veteran,Jaylen Warren,PIT,ACT,1,1.03,Average,0.9965,214.09,979.13,5.78,45.74,365.84,1.75,371.3,370.0,1.854,0.0,3.7,373.7
+21,21,0,Veteran,Quinshon Judkins,CLE,ACT,1,1.03,Average,1.0059,287.66,1034.34,8.76,32.52,213.87,0.0,359.37,361.49,1.25,0.0,2.51,364.0
+22,22,0,Veteran,J.K. Dobbins,DEN,ACT,1,1.03,Average,0.9986,254.6,1241.84,8.57,23.22,98.7,0.0,337.93,337.46,0.135,0.0,0.27,337.73
+23,23,0,Veteran,Kenneth Walker III,KC,ACT,1,1.03,Average,0.9965,232.02,1043.1,6.17,36.25,310.2,0.28,333.78,332.61,0.824,0.116,1.87,334.48
+24,24,0,Veteran,Tony Pollard,TEN,ACT,1,1.03,Average,1.0016,253.82,1113.17,5.29,37.34,227.82,0.0,329.45,329.98,0.824,0.0,1.65,331.63
+25,25,0,Veteran,Rico Dowdle,PIT,ACT,2,0.95,Average,0.9965,212.06,963.11,4.96,35.29,265.39,1.26,330.3,329.14,0.0,0.0,0.0,329.14
+26,26,0,Veteran,Rhamondre Stevenson,NE,ACT,1,1.03,Average,1.0018,177.0,787.17,8.4,41.42,399.54,2.12,324.24,324.82,0.146,0.0,0.29,325.11
+27,27,0,Veteran,TreVeyon Henderson,NE,ACT,2,0.95,Average,1.0018,171.0,865.45,8.55,33.25,209.95,0.95,313.6,314.16,3.8,0.0,7.61,321.77
+28,28,0,Veteran,Kenny Gainwell,TB,ACT,2,0.95,Average,0.9978,102.24,472.41,4.1,60.03,398.85,2.28,311.6,310.91,0.0,0.76,1.52,312.43
+29,29,0,Veteran,RJ Harvey,DEN,ACT,2,0.95,Average,0.9986,138.7,513.0,6.65,44.65,338.2,4.75,310.08,309.65,0.95,0.0,1.9,311.55
+30,30,0,Veteran,David Montgomery,HOU,ACT,1,1.03,Average,0.9988,180.72,813.86,9.72,26.28,215.49,0.0,296.01,295.65,0.25,0.0,0.5,296.15
