@@ -4,7 +4,7 @@ An interactive Python and Streamlit application that projects and ranks the top 
 
 ## Live Dashboard
 
-The public Streamlit dashboard link will be added here after deployment.
+[Open the interactive dashboard](https://fantasy-rb-projection-engine.streamlit.app/)
 
 ## Project Overview
 
